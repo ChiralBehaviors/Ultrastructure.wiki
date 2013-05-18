@@ -1,0 +1,1 @@
+This page describes the concept of a Java Stored Procedure and their use in the ultrastructure core implementation.
