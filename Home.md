@@ -18,6 +18,7 @@ There exist complex operating rule engines, or COREs, consisting of ≤ 50 rulef
 ## Core Concepts
 
 * [Ruleform](https://github.com/Hellblazer/Ultrastructure/wiki/Ruleform)
+* [Animation Procedures](https://github.com/Hellblazer/Ultrastructure/wiki/Animation-Procedures)
 * [Existential Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Existential-Ruleforms)
 * [Compound Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Compound-Ruleforms)
 * [Network Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Network-Ruleforms)
