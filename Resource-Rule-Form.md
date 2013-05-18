@@ -1,0 +1,1 @@
+This page describes the Resource existential rule form.
