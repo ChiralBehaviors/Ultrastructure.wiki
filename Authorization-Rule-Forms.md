@@ -1,0 +1,1 @@
+This page describes the concept of authorization rule forms and lists the authorization rule forms in the core implementation of ultrastructure.
