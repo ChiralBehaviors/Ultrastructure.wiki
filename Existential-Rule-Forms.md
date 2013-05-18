@@ -18,3 +18,4 @@ This page describes the concept of the existential rule forms and lists the exis
 
 [Action Rule Form](https://github.com/Hellblazer/Ultrastructure/wiki/Action-Rule-Form) - The existential rule form that defines actions resources may take on other entities.
 
+[Status Code Rule Form](https://github.com/Hellblazer/Ultrastructure/wiki/Status-Code-Rule-Form) - The existential rule form that defines the status a Job may be in.
