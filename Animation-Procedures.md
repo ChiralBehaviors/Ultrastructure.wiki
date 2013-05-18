@@ -1,0 +1,1 @@
+This page describes the concept of animation procedures in the core ultrastructure implementation.
