@@ -1,1 +1,0 @@
-This page describes the Attribute existential rule form.
