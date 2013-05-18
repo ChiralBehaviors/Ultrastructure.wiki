@@ -1,1 +1,0 @@
-This page describes the Location existential rule form.
