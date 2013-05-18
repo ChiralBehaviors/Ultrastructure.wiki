@@ -1,1 +1,0 @@
-This page describes the CoordinateKind rule form.  This is an existential rule form that defines the kind of a Coordinate.
