@@ -1,6 +1,6 @@
 Welcome to the Ultrastructure wiki!
 
-[Ultrastructure Overview](https://github.com/Hellblazer/Ultrastructure/wiki/Ultrastructure-Overview)
+Please see the [Ultrastructure Overview](https://github.com/Hellblazer/Ultrastructure/wiki/Ultrastructure-Overview) for an introduction of what Ultrastructure is.
 
 ## Core Concepts
 
@@ -12,3 +12,5 @@ Welcome to the Ultrastructure wiki!
 * [Authorization Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Authorization-Ruleforms)
 * [Protocol](https://github.com/Hellblazer/Ultrastructure/wiki/Protocol-Ruleform)
 * [Meta protocol](https://github.com/Hellblazer/Ultrastructure/wiki/Meta-Protocol-Ruleform)
+
+## Architecture and Design
