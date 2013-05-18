@@ -1,0 +1,1 @@
+This page describes the Job rule form.  The Job existential rule form defines tasks that are carried out by resources.
