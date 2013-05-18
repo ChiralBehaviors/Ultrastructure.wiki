@@ -1,0 +1,1 @@
+This page describes the concept of the existential rule forms and lists the existential rule forms in the core ultrastructure implementation.
