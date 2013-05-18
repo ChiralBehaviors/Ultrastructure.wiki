@@ -1,0 +1,1 @@
+This page describes the Job ruleform.  The Job existential ruleform defines tasks that are carried out by resources.
