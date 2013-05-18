@@ -1,5 +1,17 @@
 Welcome to the Ultrastructure wiki!
 
+
+## Core Concepts
+
+* [Ruleform](https://github.com/Hellblazer/Ultrastructure/wiki/Ruleform)
+* [Animation Procedures](https://github.com/Hellblazer/Ultrastructure/wiki/Animation-Procedures)
+* [Existential Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Existential-Ruleforms)
+* [Compound Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Compound-Ruleforms)
+* [Network Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Network-Ruleforms)
+* [Authorization Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Authorization-Ruleforms)
+* [Protocol](https://github.com/Hellblazer/Ultrastructure/wiki/Protocol-Ruleform)
+* [Meta protocol](https://github.com/Hellblazer/Ultrastructure/wiki/Meta-Protocol-Ruleform)
+
 ##Overview
 
 Ultrastructure is a way of organizing information and dealing with complex modeling of the processes that make up our world.  Ultrastructure was developed by Jeffery Long and introduced in the [1994 Communications of the ACM article](https://dl.acm.org/citation.cfm?id=204892) of the same name.  It is a general theory on the representation of complex rules.  These rules define complex systems and how they evolve over time.  Ultrastructure is based on two core hypothesis:
@@ -17,21 +29,20 @@ There exist complex operating rule engines, or COREs, consisting of ≤ 50 rulef
 
 ## Classifying System Structure
 
+Real systems are characterized by their complexity.  Entities in these systems change classifications depending on how they are viewed.  For example, take the employee of a large corporations.  These employees are often customers of the same corporations that employ them.  Worse, they inevitably have different roles within these corporations as facets of the jobs they perform within them.  So, when viewed as a customer of the corporation, they have certain attributes that correspond to being a customer - e.g. credit information, billing address, shipping address, shipping orders, disputes, etc.  When viewed as an employee, these entities have reporting managers, employee ids and capabilities within the organization.  Modern object oriented and entity based relational modeling has a hard time dealing with these multiple aspects of entities.  This modeling of the complexity and context sensitive resolution of entities is one of the strengths of the Ultrastructure theory.
+
 ### Surface Structure
 
-The surface structure of a system is simply the observable state of the system.  Real systems are characterized by their complexity.  Entities in these systems change classifications depending on how they are viewed.  For example, take the employee of a large corporations.  These employees are often customers of the same corporations that employ them.  Worse, they inevitably have different roles within these corporations as facets of the jobs they perform within them.  So, when viewed as a customer of the corporation, they have certain attributes that correspond to being a customer - e.g. credit information, billing address, shipping address, shipping orders, disputes, etc.  When viewed as an employee, these entities have reporting managers, employee ids and capabilities within the organization.  Modern object oriented and entity based relational modeling has a hard time dealing with these multiple aspects of entities.  This modeling of the complexity and context sensitive resolution of entities is one of the strengths of the Ultrastructure theory.
+The surface structure of a system is simply the observable state of the system.  The surface structure is not explicitly stored anywhere in an Ultra-Structure system, but arises out of the use of that system, from the animation and interaction of the rules that define it.
 
 ### Middle Structure
 
+The middle structure of a system consists of all the rule instances that define a specific system. In practical terms, in the implementation of Ultrastructure, the middle structure consists of the contents of the database tables that define the rules.
+
 ### Deep Structure
 
-## Core Concepts
+The deep structure of a system is defined by [Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Ruleform).  Ultrastructure is a notational system, and ruleforms are the embodiment of this notation. Ruleforms are collections or classes of formally equivalent rules.  Unlike other rule based systems, Ultrastructure classifies rules into ruleforms.  Collections of these ruleforms form the deep structure of the system.  These ruleforms describe the _form_ that instances of ruleforms can take. This means that rules are not free form, but have structure that limits these instances in the system.  Ultrastructure leverages relational theory to constrain how ruleforms are _related_ to each other.  As such, ruleforms form clusters of related forms.
 
-* [Ruleform](https://github.com/Hellblazer/Ultrastructure/wiki/Ruleform)
-* [Animation Procedures](https://github.com/Hellblazer/Ultrastructure/wiki/Animation-Procedures)
-* [Existential Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Existential-Ruleforms)
-* [Compound Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Compound-Ruleforms)
-* [Network Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Network-Ruleforms)
-* [Authorization Ruleforms](https://github.com/Hellblazer/Ultrastructure/wiki/Authorization-Ruleforms)
-* [Protocol](https://github.com/Hellblazer/Ultrastructure/wiki/Protocol-Ruleform)
-* [Meta protocol](https://github.com/Hellblazer/Ultrastructure/wiki/Meta-Protocol-Ruleform)
+### Animation Procedures
+
+In order for the rules defined in a system to have any kind of effects, they must be interpreted and acted upon. In Ultrastructure, small software methods known as “animation procedures” perform this function. These methods are designed to operate in a general manner on ruleforms rather than on individual rules. In this way, the coded software may remain stable in the face of changing system requirements. By being coded to ruleforms, they will be able to properly manipulate any rules contained in those ruleforms. The purpose of animation procedures is thus to separate control logic from “world knowledge” - all information specific to the system itself is contained in rules while the animation procedures define things like which ruleforms to inspect, and in which order.
