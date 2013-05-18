@@ -2,6 +2,8 @@ This page describes the concept of the existential rule forms and lists the exis
 
 # Existential Rule Forms
 
+[Relationship Rule Form](https://github.com/Hellblazer/Ultrastructure/wiki/Relationship-Rule-Form) - The existential rule form that defines the network relationships that exist between entities.
+
 [Resource Rule Form](https://github.com/Hellblazer/Ultrastructure/wiki/Resource-Rule-Form) - The existential rule form representing all entities that can perform services
 
 [Product Rule Form](https://github.com/Hellblazer/Ultrastructure/wiki/Product-Rule-Form) - The existential rule form representing all things and services.
