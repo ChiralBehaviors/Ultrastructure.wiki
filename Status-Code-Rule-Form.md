@@ -1,1 +1,0 @@
-This page describes the Status Code rule form.  This existential rule form describes the status that Job is in.
