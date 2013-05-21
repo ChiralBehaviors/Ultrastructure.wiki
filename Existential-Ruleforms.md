@@ -1,4 +1,4 @@
-This page describes the concept of the existential ruleforms and lists the existential ruleforms in the core ultrastructure implementation.
+Existential ruleforms are records in a table with one primary key. They are used to declare what entities exist, groupings for entities, classifiers, and other atomic pieces of information. Ex: "Bee is an ANIMAL", "GU exists as an AGENCY".
 
 # Existential Ruleforms
 
