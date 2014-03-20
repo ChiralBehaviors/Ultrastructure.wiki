@@ -11,3 +11,4 @@
  * Jobs (yes)
  * Protocols ?
  * etc.
+* implement the recursive network delete
