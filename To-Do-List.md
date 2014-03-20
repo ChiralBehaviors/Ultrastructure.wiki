@@ -14,3 +14,4 @@
 * implement the recursive network delete
 * implement the interval aggregation along the interval network
 * rationalize the SQL error codes returned from the various stored procedures.  Right now they suck.
+* right now we can have multiple initial states.  need to differentiate between them somehow for the user to indicate which one to use.
