@@ -12,3 +12,4 @@
  * Protocols ?
  * etc.
 * implement the recursive network delete
+* implement the interval aggregation along the interval network
