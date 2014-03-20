@@ -13,3 +13,4 @@
  * etc.
 * implement the recursive network delete
 * implement the interval aggregation along the interval network
+* rationalize the SQL error codes returned from the various stored procedures.  Right now they suck.
