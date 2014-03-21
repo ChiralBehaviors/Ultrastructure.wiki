@@ -7,7 +7,7 @@
 * **(done)** Add a constraint to jobs such that no job can enter into a terminal state until all its children are in a terminal state
 * **(done)** Add constraint to ensure that only the initial state of a job can be entered from the unset state.
 * Add constraint that checks to see if a state graph has more than one initial state, and throw an error in that case.
-* Add a constraint to jobs such that no children can be added to a job that is in a terminal state.
+* **(done)** Add a constraint to jobs such that no children can be added to a job that is in a terminal state.
 * Audit what ruleforms should be immutable
  * Networks (yes)
  * Jobs (yes)
