@@ -5,7 +5,11 @@ Describes the network inference and graph maintenance process.
 if (a r b AND b r2 c) -> (a R c)
 
 ## Inference State
-For a network edge, we keep track of the inference rule that generated the edge as well as the (inserted) network edge that derived (triggered) the inference - the "inferredFrom" in the Network.
+
+* inferenceRule - the inference rule that generated the inferred edge
+* inferredFrom - the (inserted) network edge that derived (triggered) the inference
+* premise1 - the first premise of the inference, i.e. the edge that represents the premise 1 in the inference.
+* premise2 - the second premise of the inference, i.e. the edge that represents the premise 2 in the inference.
 
 ## Network Inference (Edge Insert)
 
