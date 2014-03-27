@@ -21,6 +21,5 @@
 * add pointer to inference rule that generated the inferred edge, also the edge that derived the inference.
 * use inference rule on edge and the edge where it was inferred from in deletion to ensure inferential integrity.
 * inference rules have to be immutable.
-* when inference rules are deleted, the inference graph as to be updated (delete all edges that point back to the rule
-* Add trigger to existential ruleform entities to maintain the network graph under delete.
+* All foreign key columns should be set to ON DELETE CASCADE.
 
