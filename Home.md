@@ -13,5 +13,4 @@ Please see the [Ultrastructure Overview](https://github.com/Hellblazer/Ultrastru
 * [Protocol](https://github.com/Hellblazer/Ultrastructure/wiki/Protocol-Ruleform)
 * [Meta protocol](https://github.com/Hellblazer/Ultrastructure/wiki/Meta-Protocol-Ruleform)
 * [Jobs, Protocols, and Meta Protocols](https://github.com/Hellblazer/Ultrastructure/wiki/Job-Ruleform)
-
-## Architecture and Design
+* [Network Inference](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Network-Inference)
