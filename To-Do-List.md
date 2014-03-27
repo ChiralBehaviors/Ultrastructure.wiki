@@ -22,4 +22,5 @@
 * use inference rule on edge in deletion to ensure inferential integrity.
 * inference rules have to be immutable.
 * when inference rules are deleted, the inference graph as to be updated (delete all edges that point back to the rule
+* Add trigger to existential ruleform entities to maintain the network graph under delete.
 
