@@ -22,4 +22,6 @@
 * use inference rule on edge and the edge where it was inferred from in deletion to ensure inferential integrity.
 * inference rules have to be immutable.
 * All foreign key columns should be set to ON DELETE CASCADE.
+* All foreign key columns are NON UPDATEABLE
+* job.parent points to itself if no parent
 
