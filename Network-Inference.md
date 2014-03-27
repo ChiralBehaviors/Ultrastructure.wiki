@@ -32,4 +32,9 @@ On a primitive insert, the inference state is set to:
 Do a recursive query, inferring all edges from the inserted edge.  Inferred edges track the inference rule, and the edge that triggered it's inference.  If the edge that derived the inference is, itself derived 
 
 ## Node Deletion
+
+Node deletion will trigger cascading deletes on inferred and non-inferred edges in the inference graph.
+
 ## Edge Deletion
+
+Edge deletion will trigger cascading deletes on inferred and non-inferred edges in the inference graph.
