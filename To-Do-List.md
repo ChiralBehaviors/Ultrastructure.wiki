@@ -18,8 +18,8 @@
 * implement the interval aggregation along the interval network
 * rationalize the SQL error codes returned from the various stored procedures.  Right now they suck.
 * right now we can have multiple initial states.  need to differentiate between them somehow for the user to indicate which one to use. - throw error when building state graph in this case.
-* add pointer to inference rule that generated the inferred edge.
-* use inference rule on edge in deletion to ensure inferential integrity.
+* add pointer to inference rule that generated the inferred edge, also the edge that derived the inference.
+* use inference rule on edge and the edge where it was inferred from in deletion to ensure inferential integrity.
 * inference rules have to be immutable.
 * when inference rules are deleted, the inference graph as to be updated (delete all edges that point back to the rule
 * Add trigger to existential ruleform entities to maintain the network graph under delete.
