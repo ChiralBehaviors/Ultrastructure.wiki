@@ -21,7 +21,7 @@
 * add pointer to inference rule that generated the inferred edge, also the edge that derived the inference.
 * use inference rule on edge and the edge where it was inferred from in deletion to ensure inferential integrity.
 * inference rules have to be immutable.
-* All foreign key columns should be set to ON DELETE CASCADE.
-* All foreign key columns are NON UPDATEABLE
-* job.parent points to itself if no parent
+* (Hallie) All foreign key columns should be set to ON DELETE CASCADE.
+* (Hallie) All foreign key columns are NON UPDATEABLE
+* (Hallie) job.parent points to itself if no parent
 
