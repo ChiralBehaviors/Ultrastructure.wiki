@@ -3,14 +3,14 @@ Describes the network inference and graph maintenance process.  This process use
 ***
 
 ## Inference Rules
-if (a r b AND b r2 c) -> (a R c)
+if (a R1 b AND b R2 c) -> (a R3 c)
 
 ## Inference State
 
 * inferenceRule - the inference rule that generated the inferred edge
 * inferredFrom - the (inserted) network edge that derived (triggered) the inference
-* premise1 - the first premise of the inference, i.e. the edge that represents the premise 1 in the inference.
-* premise2 - the second premise of the inference, i.e. the edge that represents the premise 2 in the inference.
+* premise1 - the first premise of the inference, i.e. the edge that represents the premise 1 in the inference. (a R1 b)
+* premise2 - the second premise of the inference, i.e. the edge that represents the premise 2 in the inference. (a R2 b)
 
 The inference state allows us to use cascading deletes to maintain correctness of network inferences when deleting state:
 * network inference
