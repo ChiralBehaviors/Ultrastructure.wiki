@@ -24,4 +24,5 @@
 * (Hallie) All foreign key columns should be set to ON DELETE CASCADE.
 * (Hallie) All foreign key columns are NON UPDATEABLE
 * (Hallie) job.parent points to itself if no parent
+* (Hallie) get rid of the maven dependency for Pair and use something else
 
