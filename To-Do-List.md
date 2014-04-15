@@ -25,4 +25,5 @@
 * (Hallie) All foreign key columns are NON UPDATEABLE
 * (Hallie) job.parent points to itself if no parent
 * (Hallie) get rid of the maven dependency for Pair and use something else
+* (Hallie) rename Protocol fields so it's more obvious which fields correspond to which jobs
 
