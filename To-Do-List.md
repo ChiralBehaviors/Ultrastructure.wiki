@@ -28,4 +28,5 @@
 * (Hallie) rename Protocol fields so it's more obvious which fields correspond to which jobs
 * Either do something with the ClassifiedAttributeAuth value columns or remove them
 * ClassifiedAttributeAuth validation. Figure out if a particular Existential Ruleform should have a particular attribute based on ClassifiedAttributeAuths
+* Figure out how to restrict the number of edges of a given type coming off a node.
 
