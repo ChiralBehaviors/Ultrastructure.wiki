@@ -15,4 +15,6 @@ Please see the [Ultrastructure Overview](https://github.com/Hellblazer/Ultrastru
 * [Jobs, Protocols, and Meta Protocols](https://github.com/Hellblazer/Ultrastructure/wiki/Job-Ruleform)
 * [Network Inference](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Network-Inference)
 
+[Immutable Identity](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Immutable-Identity)
+
 [To Do List](https://github.com/ChiralBehaviors/Ultrastructure/wiki/To-Do-List)
