@@ -14,7 +14,7 @@ No Universe too big.
 
 There exist complex operating rule engines, or COREs, consisting of < 50 ruleforms, that are sufficient to represent all rules found among systems sharing broad family resemblances.
 
-Another serious sentence.  It means that you're awesome system?  Less than 50 relational tables.
+Another serious sentence.  It means that your awesome system?  Less than 50 relational tables.
 
 Bitches.
 
