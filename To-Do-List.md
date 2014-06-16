@@ -4,7 +4,7 @@
 * **Must have** Add check for maximum depth of a job parent chain to prevent infinite job chains to to the equivalent of recursion of infinite loops in the protocols
 * **Must have** Add column on the job that points to the protocol that created it.
 * **Must have** Either protocols should be fired only on job insert or only on specific job status changes, but not every time a job changes status.
-* **Must have** JobChronology.notes should be nullable
+* **DONE - Must have** JobChronology.notes should be nullable
 * **Must have** Track every job field in job chronology 
 * (NTH) TestDebuggingUtils
 * (NTH)Allow use of (Any) in network inference to simplify inductions that traverse any relationships
