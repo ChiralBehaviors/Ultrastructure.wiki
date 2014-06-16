@@ -14,14 +14,14 @@
  * Inference rules (yes)
  * Protocols ?
  * etc.
-* implement the recursive network delete
+* **(done)**implement the recursive network delete
 * implement the interval aggregation along the interval network
 * rationalize the SQL error codes returned from the various stored procedures.  Right now they suck.
 * right now we can have multiple initial states.  need to differentiate between them somehow for the user to indicate which one to use. - throw error when building state graph in this case.
-* add pointer to inference rule that generated the inferred edge, also the edge that derived the inference.
-* use inference rule on edge and the edge where it was inferred from in deletion to ensure inferential integrity.
+* **(done)** add pointer to inference rule that generated the inferred edge, also the edge that derived the inference.
+* **(done)** use inference rule on edge and the edge where it was inferred from in deletion to ensure inferential integrity.
 * inference rules have to be immutable.
-* (Hallie) All foreign key columns should be set to ON DELETE CASCADE.
+* **(done)** All foreign key columns should be set to ON DELETE CASCADE.
 * (Hallie) All foreign key columns are NON UPDATEABLE
 * (Hallie) job.parent points to itself if no parent
 * **(done)** (Hallie) get rid of the maven dependency for Pair and use something else
