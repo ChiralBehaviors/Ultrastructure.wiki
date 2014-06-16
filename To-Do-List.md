@@ -1,4 +1,5 @@
 ## A list of things to do
+* **Must have** rationalize the SQL error codes returned from the various stored procedures.  Right now they suck.
 * **Must have** shitloads of testing
 * **Must have** Add check for maximum depth of a job parent chain to prevent infinite job chains to to the equivalent of recursion of infinite loops in the protocols
 * **Must have** Add column on the job that points to the protocol that created it.
@@ -20,7 +21,6 @@
  * etc.
 * **(done)**implement the recursive network delete
 * (NTH)implement the interval aggregation along the interval network
-* **Must have** rationalize the SQL error codes returned from the various stored procedures.  Right now they suck.
 * **(done)** add pointer to inference rule that generated the inferred edge, also the edge that derived the inference.
 * **(done)** use inference rule on edge and the edge where it was inferred from in deletion to ensure inferential integrity.
 * (NTH)inference rules have to be immutable.
