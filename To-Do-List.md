@@ -6,6 +6,7 @@
 * **Must have** Either protocols should be fired only on job insert or only on specific job status changes, but not every time a job changes status.
 * **DONE - Must have** JobChronology.notes should be nullable
 * **Must have** Track every job field in job chronology 
+* (NTH) Force users to log all job changes through JobModel, rather than on the job object directly, or rewrite the triggers
 * (NTH) TestDebuggingUtils
 * (NTH)Allow use of (Any) in network inference to simplify inductions that traverse any relationships
 * (NTH)Add case insensitive uniqueness index on attribute.name+type, relationship.name, unit.name
