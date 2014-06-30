@@ -2,11 +2,14 @@
 * **Must have** rationalize the SQL error codes returned from the various stored procedures.  Right now they suck.
 * **Must have** shitloads of testing
 * **Must have** Add check for maximum depth of a job parent chain to prevent infinite job chains to to the equivalent of recursion of infinite loops in the protocols
+* **Must have** Add columns for agency authority to all network edges - default to CoRE
+* **Must have** Add network attributes to all edges
 * **DONE - Must have** Add column on the job that points to the protocol that created it.
 * **DONE - Must have** Either protocols should be fired only on job insert or only on specific job status changes, but not every time a job changes status.
 * **DONE - Must have** JobChronology.notes should be nullable
 * **DONE - Must have** Track every job field in job chronology 
 * **DONE** (NTH) Force users to log all job changes through JobModel, rather than on the job object directly, or rewrite the triggers
+* NTH Agency authority column population
 * (NTH) TestDebuggingUtils
 * (NTH)Allow use of (Any) in network inference to simplify inductions that traverse any relationships
 * (NTH)Add case insensitive uniqueness index on attribute.name+type, relationship.name, unit.name
