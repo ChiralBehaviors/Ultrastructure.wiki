@@ -3,7 +3,7 @@
 * NTH shitloads of testing
 * NTH Add check for maximum depth of a job parent chain to prevent infinite job chains to to the equivalent of recursion of infinite loops in the protocols
 * NTH Add columns for agency authority to all network edges - default to CoRE
-* **Must have** Add network attributes to all edges
+* **DONE - Add network attributes to all edges
 * **DONE - Must have** Add column on the job that points to the protocol that created it.
 * **DONE - Must have** Either protocols should be fired only on job insert or only on specific job status changes, but not every time a job changes status.
 * **DONE - Must have** JobChronology.notes should be nullable
