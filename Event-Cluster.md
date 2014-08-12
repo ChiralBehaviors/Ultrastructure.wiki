@@ -1,12 +1,16 @@
 The Event Cluster is the group of ruleforms that implement workflow
 ***
 ## Ruleforms
+
 ### Primary Ruleforms
 * Job
 * Job Chronology
 * Protocol
 * Meta Protocol
 * Status Code
+* Product Child Sequencing Authorization
+* Product Parent Sequencing Authorization
+* Product Sibling Sequencing Authorization
 
 ### Contextual Ruleforms
 
@@ -27,6 +31,7 @@ The Event Cluster is the group of ruleforms that implement workflow
 ##Job Ruleform
 
 ### Primary factors
+
 * Requester - the Agency that requested this job
 * Assign To - the Agency assigned to this job
 * Service - the service performed by 
@@ -45,9 +50,9 @@ The Event Cluster is the group of ruleforms that implement workflow
 * Deliver To Attribute - the attribute indicated on the Location to deliver the product
 * Deliver From Attribute - the attribute indicated on the Location the product is delivered from
 
-##Jobs as State Machines
+##Job as a State Machine
 
-Jobs are the state machines of the Ultrastructure system.  Each job has a current status.  The status codes for a given service 
+Jobs are the state machines of the Ultrastructure system.  Each job has a current status.  The status codes for a given service form a state transition diagram
 
 ##Job Creation
 
