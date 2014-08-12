@@ -38,16 +38,17 @@ The Event Cluster is the group of ruleforms that implement workflow
 
 ### Secondary Factors
 
-* Requester Attribute
-* Service Attribute
-* Product Attribute
-* Assign To Attribute
-* Deliver To Attribute
-* Deliver From Attribute
+* Requester Attribute - the attribute indicated on the Requester of the job's service
+* Service Attribute - the attribute indicated on the Service the job is performing
+* Product Attribute - the attribute indicated on the Product of the job
+* Assign To Attribute - the attribute indicated on the Agency assigned to the job
+* Deliver To Attribute - the attribute indicated on the Location to deliver the product
+* Deliver From Attribute - the attribute indicated on the Location the product is delivered from
 
 ##Jobs as State Machines
 
 Jobs are the state machines of the Ultrastructure system.  Each job has a current status.  The status codes for a given service 
+
 ##Job Creation
 
 All jobs are created by agencies.  The most direct method is some agency inserts a new Job into the system.  In this case, the Job has no parent.
