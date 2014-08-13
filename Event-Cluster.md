@@ -8,6 +8,7 @@ The Event Cluster is the group of ruleforms that implement workflow
 * Protocol
 * Meta Protocol
 * Status Code
+* Status Code Sequencing
 * Product Child Sequencing Authorization
 * Product Parent Sequencing Authorization
 * Product Sibling Sequencing Authorization
@@ -52,7 +53,7 @@ The Event Cluster is the group of ruleforms that implement workflow
 
 ##Job as a State Machine
 
-Jobs are the state machines of the Ultrastructure system.  Each job has a current status.  The status codes for a given service form a state transition diagram
+Jobs are the state machines of the Ultrastructure system.  Each job has a current status.  The status codes for a given service form a state transition diagram.  That is, a given job's status may only move through the allowed transitions 
 
 ##Job Creation
 
