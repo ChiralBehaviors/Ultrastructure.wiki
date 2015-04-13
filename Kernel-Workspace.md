@@ -1,0 +1,1 @@
+The Kernel Workspace is the fundamental workspace in Ultrastructure.  This workspace defines the core ontology needed by the Ultrastructure core animation behavior.
