@@ -10,7 +10,7 @@ if (a R1 b AND b R2 c) -> (a R3 c)
 * inferenceRule - the inference rule that generated the inferred edge
 * inferredFrom - the (inserted) network edge that derived (triggered) the inference
 * premise1 - the first premise of the inference, i.e. the edge that represents the premise 1 in the inference. (a R1 b)
-* premise2 - the second premise of the inference, i.e. the edge that represents the premise 2 in the inference. (a R2 b)
+* premise2 - the second premise of the inference, i.e. the edge that represents the premise 2 in the inference. (b R2 c)
 
 The inference state allows us to use cascading deletes to maintain correctness of network inferences when deleting state:
 * network inference
