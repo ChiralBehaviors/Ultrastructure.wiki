@@ -1,0 +1,1 @@
+This page describes the Phantasm system in Ultrastructure.  Phantasm is a simple, elegant way to integrate complex, multi faceted systems into your favorite programming language.  Currently, the state - structural  graph - model is driven by Java annotations, but you can add behavior in any language the JVM supports.
