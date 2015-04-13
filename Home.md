@@ -16,6 +16,6 @@ _There exist complex operating rule engines, or COREs, consisting of < 50 rulefo
 
 Another serious sentence.  It means that your awesome system?  Less than 50 relational tables.
 
-Bitches.
-
 No Microcosm too small.
+
+In teh end, we have about 20% more tables, but we think the result is worth it ;)
