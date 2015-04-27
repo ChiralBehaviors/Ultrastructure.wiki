@@ -10,7 +10,9 @@ Java is a strongly typed language that provides sophisticated runtime processing
 
 Phantasm provides the ability to add behavior to an existential ruleform instance - e.g. a Product row.  This model is presented to the Java programmer as an annotations and interface framework.  A common super interface, PhantasmBase marks this interface (or sub interfaces) as a Phantasm.  Programmers add the @State annotation to indicate the Ultrastructure network classification constraints for this class of Phantasms.  When new instances of the Phantasm are created, the underlying product ruleform is automatically classified according to the declarations of the @State annotation for the Phantasm.  When existing instances are retrieved from the underlying database, the classifications declared in the @State annotation are validated against this instance.
 
-The programmer can define getters and setters of authorized attributes for the @State facets.  Programmers can add Java 1.8 default methods to add behavior to the Phantasm.
+The programmer can define getters and setters of authorized attributes for the @State facets.  Arrays, lists and mapped primitive attributes are provided.  Network relationships are modeled by adding @Edge to a method to indicate network traversal within the existential entity network that the Phantasm instance is a part of.  Programmers can add Java 1.8 default methods to add behavior to the Phantasm.
+
+The result is that you have a Java model that looks an awful lot like a class, has instance variables that can be other Phantasms or primitive types.  These Phantasms can also be combined to get multifaceted views and behavior in a natural fashion for Java programmers.
 
 ## Facets and Classifications
 
