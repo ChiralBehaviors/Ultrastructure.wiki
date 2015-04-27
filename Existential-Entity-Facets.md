@@ -2,14 +2,16 @@ The network ruleforms in Ultrastructure allow arbitrary graphs between the same 
 
 We can create a new instance of a Product and then create a network edge from this new instance with the relationship "is-a".  The new instance is now "classified" as being a Thing1.  This classification relationship is used by Ultrastructure to deduce that attributes - primitive state - are allowed by this classification.
 
-## An Example
-Continuing the example, to create a state facet for products classified as Thing1's, in Ultrastructure we would first create a NetworkAuthorization that represents the classification:
+We call these classifying relationships _Facets_.  Ultrastructure provides both state and entity relationship constraints in the form of a NetworkAuthorization.  For state constraints, the classification relationship, combined with the classifier form a network test we can apply to any given existential entity.
+
+## An State Facet Example
+Continuing this example, to create a state facet for products classified as Thing1's, we would first create a NetworkAuthorization that represents this classification:
 
 `Relationship isA = kernel.getIsA();`
 `Product thing1 = new Product("Thing 1", "The essence of things");`
 `NetworkAuthorization na = new NetworkAuthorization(isA, thing1);`
 
-This network authorization can then be used to create the AuthorizedAttributes we need to declare the facet's state.
+This network authorization can then be used to create the AuthorizedAttributes we need to declare the facet's primitive state.
 
 `Attribute urlAttribute = new Attribute("url", "the canonical representation of the URL", ValueTypes.String);`
 `ProductAttributeAuthorization url = new ProductAttributeAuthorization(na, urlAttribute);`
