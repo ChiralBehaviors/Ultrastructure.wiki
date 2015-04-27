@@ -14,6 +14,12 @@ This network authorization can then be used to create the AuthorizedAttributes w
 `Attribute urlAttribute = new Attribute("url", "the canonical representation of the URL", ValueTypes.String);`
 `ProductAttributeAuthorization url = new ProductAttributeAuthorization(na, urlAttribute);`
 
-Now we have a way to determine what, if any, primitive attributes should be associated with a particular existential entity, in a particular relationship to another entity of the same kind - a classification.  This set of authorized attributes that correspond to the classification is called a Facet of the existential entity.  
+## State Classification Via Facets
+
+State facets are a way to determine what, if any, primitive attributes should be associated with a particular existential entity, in a particular relationship to another entity of the same kind - a classification.  This set of authorized attributes that correspond to the classification is called a Facet of the existential entity.  
 
 Note that any existential entity may be multiply classified.  The attributes are not rows on the entities themselves, rather they are independent ruleforms that associate value with attribute and existential ruleform.  Facets may be added or removed at will and do not disrupt the behavior of those relying on other facets.
+
+## NetworkAuthorizations as Relationship Constraints
+
+NetworkAuthorizations may also be used to constrain relationships between ruleforms.
