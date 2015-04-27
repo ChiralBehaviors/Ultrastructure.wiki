@@ -4,7 +4,7 @@ We can create a new instance of a Product and then create a network edge from th
 
 We call these classifying relationships _Facets_.  Ultrastructure provides both state and entity relationship constraints in the form of a NetworkAuthorization.  For state constraints, the classification relationship, combined with the classifier form a network test we can apply to any given existential entity.
 
-## An State Facet Example
+## A State Facet Example
 Continuing this example, to create a state facet for products classified as Thing1's, we would first create a NetworkAuthorization that represents this classification:
 
 `Relationship isA = kernel.getIsA();`
@@ -20,8 +20,19 @@ This network authorization can then be used to create the AuthorizedAttributes w
 
 State facets are a way to determine what, if any, primitive attributes should be associated with a particular existential entity, in a particular relationship to another entity of the same kind - a classification.  This set of authorized attributes that correspond to the classification is called a Facet of the existential entity.  
 
-Note that any existential entity may be multiply classified.  The attributes are not rows on the entities themselves, rather they are independent ruleforms that associate value with attribute and existential ruleform.  Facets may be added or removed at will and do not disrupt the behavior of those relying on other facets.
+Note that an existential entity instance may be multiply classified.  The attributes are not rows on the entities themselves, rather they are independent ruleforms that associate value with attribute and existential ruleform.  Facets may be added or removed at will and do not disrupt the behavior of those relying on other facets.
 
 ## NetworkAuthorizations as Relationship Constraints
 
-NetworkAuthorizations may also be used to constrain relationships between ruleforms.
+NetworkAuthorizations may also be used to constrain relationships between ruleforms.  Continuing with the Thing1 example, say we now have the classification "is-a" "Thing 2".  And now we'd like to make network relationships between instances of Thing 1 and 2.  The NetworkAuthorization allows us to express that as:
+
+`Product thing2 = ...`
+`Relationship hasA = ...`
+`NetworkAuthorization na = new NetworkAuthorization(isA, thing1, hasA, isA, thing2);`
+
+In english, this ruleform states that if a product is-a Thing 1, then it "has-a" "Thing 2".  We can also express cardinality of this relationship:
+
+
+`NetworkAuthorization na = new NetworkAuthorization(isA, thing1, hasA, 2, isA, thing2);`
+
+Which is a rule that authorizes 2 immediate children of thing1 via the hasA relationship to products classified as thing2.
