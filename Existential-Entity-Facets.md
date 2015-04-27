@@ -35,4 +35,4 @@ In english, this ruleform states that if a product is-a Thing 1, then it "has-a"
 
 `NetworkAuthorization na = new NetworkAuthorization(isA, thing1, hasA, 2, isA, thing2);`
 
-Which is a rule that authorizes 2 immediate children of thing1 via the hasA relationship to products classified as thing2.
+This is a rule that authorizes 2 immediate children of thing1 via the hasA relationship to product instances classified as thing2.
