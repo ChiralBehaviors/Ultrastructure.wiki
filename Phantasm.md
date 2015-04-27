@@ -1,14 +1,26 @@
 This page describes the Phantasm system in Ultrastructure.  Phantasm is a simple, elegant way to integrate complex, multi faceted systems modeled in Ultrastructure into your favorite programming language.  Currently, the state - ultrastructure - model is driven by Java annotations, but you can add behavior in any language the JVM supports.
 
+## Prerequisite Concepts
+
+[Existential Ruleforms](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Existential-Ruleforms) - Phantasms are modeled on the existential entity ruleforms.
+
+[Network Ruleforms](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Network-Ruleforms) - Phantasm represents constrained existential network graphs as Java interfaces.
+
+[Existential Entity Facets](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Existential-Entity-Facets) - central to Phantasm framework for primitive declaration and graph constraints.
+
 ## Problem Statement
 
-Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to integrate Ultrastructure system models into a programming language.  The problem with language integration is the seamless part.  That is, how can we do the least work by leveraging the language features to represent our model.
+Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to integrate Ultrastructure system models into a programming language.  The problem with language integration is the seamless part.  That is, how can we do the least work by leveraging the language features to represent our model with a natural expression in that language.
 
-Java is a strongly typed language that provides sophisticated runtime processing facilities for reflection and proxying.  What we would like is a way to express the various graph rules and other inter entity authorizations in a natural (natural enough, at least) that allows us to cleanly model the aspect oriented models that ultrastructure allows us to develop.
+Java is a strongly typed language that provides sophisticated runtime processing facilities for reflection and proxying.  What we would like is a way to express the various primitive state and graph constraints as well as other inter entity authorizations in natural (natural enough, at least) Java idioms that allow modeling of the aspect oriented models that ultrastructure allows us to develop.
 
 ## Phantasm Model
 
-Phantasm provides the ability to add behavior to an existential ruleform instance - e.g. a Product row.  This model is presented to the Java programmer as an annotations and interface framework.  A common super interface, PhantasmBase marks this interface (or sub interfaces) as a Phantasm.  Programmers add the @State annotation to indicate the Ultrastructure network classification constraints for this class of Phantasms.  When new instances of the Phantasm are created, the underlying product ruleform is automatically classified according to the declarations of the @State annotation for the Phantasm.  When existing instances are retrieved from the underlying database, the classifications declared in the @State annotation are validated against this instance.
+Simply put, phantasm provides the ability to add behavior to an existential ruleform instance - e.g. a Product row or an Agency row.  The relationship between a Phantasm instance and a ruleform instance is not strictly one to one.  Phantasms represent one or more [facets](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Existential-Entity-Facets) of a given ruleform instance.  Different phantasm representations can combine different facets of the existential ruleform.
+
+The Phantasm model allows you to
+
+This model is presented to the Java programmer as an annotations and interface framework.  A common super interface, PhantasmBase marks this interface (or sub interfaces) as a Phantasm.  Phantasms may have multiple a.  Programmers add the @State annotation to indicate the Ultrastructure network classification constraints for this class of Phantasms.  When new instances of the Phantasm are created, the underlying product ruleform is automatically classified according to the declarations of the @State annotation for the Phantasm.  When existing instances are retrieved from the underlying database, the classifications declared in the @State annotation are validated against this instance.
 
 The programmer can define getters and setters of authorized attributes for the @State facets.  Arrays, lists and mapped primitive attributes are provided.  Network relationships are modeled by adding @Edge to a method to indicate network traversal within the existential entity network that the Phantasm instance is a part of.  Programmers can add Java 1.8 default methods to add behavior to the Phantasm.
 
