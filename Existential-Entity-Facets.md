@@ -1,0 +1,1 @@
+The network ruleforms in Ultrastructure allow arbitrary graphs between the same existential entity type.  We can use networks to provide _classification_ of existential entities.  For example, 
