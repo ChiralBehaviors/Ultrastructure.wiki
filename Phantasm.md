@@ -16,15 +16,17 @@ Java is a strongly typed language that provides sophisticated runtime processing
 
 ## Phantasm Model
 
-Simply put, phantasm provides the ability to add behavior to an existential ruleform instance - e.g. a Product row or an Agency row.  The relationship between a Phantasm instance and a ruleform instance is not strictly one to one.  Phantasms represent one or more [facets](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Existential-Entity-Facets) of a given ruleform instance.  Different phantasm representations can combine different facets of the existential ruleform.
+Simply put, phantasm provides the ability to add aspect oriented behavior to an existential ruleform instance - e.g. a Product, Agency, etc. row.
 
-The Phantasm model allows you to
+Phantasms represent one or more [facets](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Existential-Entity-Facets) of a given ruleform instance.  Different phantasm representations may combine different facets of the existential ruleform.
 
-This model is presented to the Java programmer as an annotations and interface framework.  A common super interface, PhantasmBase marks this interface (or sub interfaces) as a Phantasm.  Phantasms may have multiple a.  Programmers add the @State annotation to indicate the Ultrastructure network classification constraints for this class of Phantasms.  When new instances of the Phantasm are created, the underlying product ruleform is automatically classified according to the declarations of the @State annotation for the Phantasm.  When existing instances are retrieved from the underlying database, the classifications declared in the @State annotation are validated against this instance.
+The Phantasm model is presented to the Java programmer as an annotations and interface framework.  A common super interface, Phantasm marks this interface (or sub interfaces) as a Phantasm.  Phantasms may have multiple @State facets.  Programmers add the @State annotation to indicate the Ultrastructure network classification constraints for this class of Phantasms.  These classifications determine the attributes that an existential entity may have when classified as such.
 
-The programmer can define getters and setters of authorized attributes for the @State facets.  Arrays, lists and mapped primitive attributes are provided.  Network relationships are modeled by adding @Edge to a method to indicate network traversal within the existential entity network that the Phantasm instance is a part of.  Programmers can add Java 1.8 default methods to add behavior to the Phantasm.
+When new instances of the Phantasm are created, the underlying product ruleform is classified according to the declarations of the @State annotation for the Phantasm.  When existing instances are retrieved from the underlying database, the classifications declared in the @State annotation are validated against this instance.  If the Ruleform isn't classified correctly, we throw a ClassCastException (in Java.
 
-The result is that you have a Java model that looks an awful lot like a class, has instance variables that can be other Phantasms or primitive types.  These Phantasms can also be combined to get multifaceted views and behavior in a natural fashion for Java programmers.
+The programmer can define getters and setters of authorized attributes for the @State facets.  Arrays, Lists and Mapped primitive attributes are provided.  Network relationships are modeled by adding @Edge to a method to indicate network traversal within the existential entity network that the Phantasm instance is a part of.  Programmers can add Java 1.8 default methods to add behavior to the Phantasm.
+
+The result is that you have a Java model that looks an awful lot like a class, has instance variables that can be other Phantasms or primitive types.  These Phantasms can also be combined to get multifaceted views and behavior in a natural fashion for Java programmers.  Aspect oriented data and relationship modeling for free ;)
 
 ## Facets and Classifications
 
@@ -34,5 +36,5 @@ Classification of attributes provides US with a "view" into a complex entity.  A
 
 ## Modeling of Facets in Java
 
-Phantasm models the state facets in Java using the
+Phantasm models the state facets in Java using interfaces.  A Phantasm extends the Phantasm interface and the generic type classifies the phantasm as a Phantasm for the existential ruleform type, classified by the @State annotations.
  
