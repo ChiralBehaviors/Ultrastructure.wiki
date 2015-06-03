@@ -3,6 +3,8 @@ Welcome to the Ultrastructure wiki!
 
 Ultrastructure is a theory for the modeling of complex systems.  The Ultrastructure application is an implementation of this theory that provides a compact, incredibly expressive platform for quickly building out applications.
 
+See the [Northwind/Ultrastructure](http://chiralbehaviors.github.io/Northwind/) mash up demo for a quick tour.
+
 ## Tiny
 The Ultrastructure platform is built on a small schema and code base, and is primarily programmed by data manipulation, not code.  The result is a compact, incredibly stable schema combined with a tiny core code implementation that animates this data.
 
