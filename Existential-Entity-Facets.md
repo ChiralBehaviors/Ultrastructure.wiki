@@ -7,14 +7,14 @@ We call these classifying relationships _Facets_.  Ultrastructure provides both 
 ## A State Facet Example
 Continuing this example, to create a state facet for products classified as Thing1's, we would first create a NetworkAuthorization that represents this classification:
 
-`Relationship isA = kernel.getIsA();`
-`Product thing1 = new Product("Thing 1", "The essence of things");`
-`NetworkAuthorization na = new NetworkAuthorization(isA, thing1);`
+    Relationship isA = kernel.getIsA();
+    Product thing1 = new Product("Thing 1", "The essence of things");
+    NetworkAuthorization na = new NetworkAuthorization(isA, thing1);
 
 This network authorization can then be used to create the AuthorizedAttributes we need to declare the facet's primitive state.
 
-`Attribute urlAttribute = new Attribute("url", "the canonical representation of the URL", ValueTypes.String);`
-`ProductAttributeAuthorization url = new ProductAttributeAuthorization(na, urlAttribute);`
+    Attribute urlAttribute = new Attribute("url", "the canonical representation of the URL", ValueTypes.String);
+    ProductAttributeAuthorization url = new ProductAttributeAuthorization(na, urlAttribute);
 
 ## State Classification Via Facets
 
@@ -26,13 +26,13 @@ Note that an existential entity instance may be multiply classified.  The attrib
 
 NetworkAuthorizations may also be used to constrain relationships between ruleforms.  Continuing with the Thing1 example, say we now have the classification "is-a" "Thing 2".  And now we'd like to make network relationships between instances of Thing 1 and 2.  The NetworkAuthorization allows us to express that as:
 
-`Product thing2 = ...`
-`Relationship hasA = ...`
-`NetworkAuthorization na = new NetworkAuthorization(isA, thing1, hasA, isA, thing2);`
+    Product thing2 = ...
+    Relationship hasA = ...
+    NetworkAuthorization na = new NetworkAuthorization(isA, thing1, hasA, isA, thing2);
 
 In english, this ruleform states that if a product is-a Thing 1, then it "has-a" "Thing 2".  We can also express cardinality of this relationship:
 
 
-`NetworkAuthorization na = new NetworkAuthorization(isA, thing1, hasA, 2, isA, thing2);`
+    NetworkAuthorization na = new NetworkAuthorization(isA, thing1, hasA, N, isA, thing2);
 
-This is a rule that authorizes 2 immediate children of thing1 via the hasA relationship to product instances classified as thing2.
+This is a rule that authorizes N immediate children of thing1 via the hasA relationship to product instances classified as thing2.
