@@ -1,0 +1,1 @@
+The Workspace Domain Specific Language (DSL) is a simplified syntax for creating workspaces in Ultrastructure.
