@@ -5,6 +5,10 @@ The [syntax for the workspace DSL is defined by an Antlr4 grammar](https://githu
 * Workspace Definition
 * Imports
 * [Existential Ruleforms](#existential-ruleforms)
+* Sequencing Authorizations
+* Inferences
+* Protocols
+* Meta Protocols
 
 
 ##Existential Ruleforms
