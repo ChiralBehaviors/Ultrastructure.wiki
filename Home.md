@@ -5,6 +5,14 @@ Ultrastructure is a theory for the modeling of complex systems.  The Ultrastruct
 
 See the [Northwind/Ultrastructure](http://chiralbehaviors.github.io/Northwind/) mash up demo for a quick tour.
 
+## Web Ready
+The Ultrastructure platform provides multiple mechanisms for using Ultrastructure as a service.  The latform provides seamless graph GRUD by implementing [Facebook's GraphQL](https://facebook.github.io/graphql/).  Using GraphQL, a single HTTP resource provides CRUD on complicated graphs with ease.
+
+The Ultrastructure platform also provides traditional REST endpoints that provide you with JSON-LD enhanced data.  In addition to REST CRUD, these REST resources also provide complete access to the metadata that defines your system.
+
+## Secure
+The Ultrastructure platform provides an intuitive and easy to administer [capability based security model](https://en.wikipedia.org/wiki/Capability-based_security).  This fine grained security model provides type, instance and field level security throughout the system.  Security modeling and administration is done using the same mechanisms and models that are used to model the system security is being applied to.  This makes it easy both to model complex and tricky security models as well as providing an intuitive, easy to administer model for maintaining the system as your security needs change and grow.
+
 ## Tiny
 The Ultrastructure platform is built on a small schema and code base, and is primarily programmed by data manipulation, not code.  The result is a compact, incredibly stable schema combined with a tiny core code implementation that animates this data.
 
