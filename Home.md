@@ -5,3 +5,4 @@ Ultrastructure is a theory for the modeling of complex systems.  The Ultrastruct
 
 See the [Northwind/Ultrastructure](http://chiralbehaviors.github.io/Northwind/) mash up demo for a quick tour.
 
+See [Things We Like About This Stuff](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Things-We-Like-About-This-Stuff) for high level usefulness.
