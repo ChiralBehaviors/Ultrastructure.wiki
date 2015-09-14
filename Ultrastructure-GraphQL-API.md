@@ -1,0 +1,1 @@
+This page describes the Ultrastructure [GraphQL](https://facebook.github.io/graphql/) API endpoint.
