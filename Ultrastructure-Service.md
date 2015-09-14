@@ -8,8 +8,8 @@ HandiNAVI is the class name of our [Dropwizard application](http://www.dropwizar
 
 ### Server.yml
 
-auth: NULL
-
+    auth: NULL
+    
     jpa:
       persistenceUnit: CoRE
       properties: 
