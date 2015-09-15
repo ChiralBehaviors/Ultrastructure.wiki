@@ -1,16 +1,12 @@
-This page describes the Phantasm system in Ultrastructure.  Phantasm is a simple, elegant way to integrate complex, multi faceted systems modeled in Ultrastructure into your favorite programming language.  Currently, the state - ultrastructure - model is driven by Java annotations, but you can add behavior in any language the JVM supports.
+This page describes the Phantasm system in Ultrastructure.  
 
-## Prerequisite Concepts
+## Phantasm 
 
-[Existential Ruleforms](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Existential-Ruleforms) - Phantasms are modeled on the existential entity ruleforms.
+Phantasm is a simple, elegant way to model complex, multi faceted systems in Ultrastructure.  The Phantasm model is a graph data and query model that provides an aspect oriented data modeling view of complex systems.
 
-[Network Ruleforms](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Network-Ruleforms) - Phantasm represents constrained existential network graphs as Java interfaces.
+Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to present the Ultrastructure system model as an API.  Phantasm is largely concerned with graph relationships, but as a natural interpretation of the model is quite object oriented, the Phantasm data model combined with animating code (in any language) provides a quite compelling programming model.
 
-[Existential Entity Facets](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Existential-Entity-Facets) - central to Phantasm framework for primitive declaration and graph constraints.
-
-## Problem Statement
-
-Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to integrate Ultrastructure system models into a programming language.  The problem with language integration is the seamless part.  That is, how can we do the least work by leveraging the language features to represent our model with a natural expression in that language.
+## API First
 
 Java is a strongly typed language that provides sophisticated runtime processing facilities for reflection and proxying.  What we would like is a way to express the various primitive state and graph constraints as well as other inter entity authorizations in natural (natural enough, at least) Java idioms that allow modeling of the aspect oriented models that ultrastructure allows us to develop.
 
