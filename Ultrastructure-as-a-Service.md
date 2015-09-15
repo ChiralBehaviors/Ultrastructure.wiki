@@ -39,8 +39,8 @@ The example above is written using Maven ${replacement.variable} style.  The fiv
 
 Once you have the server.yml file created, you can launch the HandiNAVI process using the following java command:
 
-    java -jar [navi-2.0.0-SNAPSHOT-phat.jar](http://repository-chiralbehaviors.forge.cloudbees.com/snapshot/com/chiralbehaviors/CoRE/navi/2.0.0-SNAPSHOT/navi-2.0.0-20150915.043138-1-phat.jar) -server server.yml // TODO add link when navi module is merged
+    java -jar navi-2.0.0-SNAPSHOT-phat.jar] -server server.yml // TODO add link when navi module is merged
 
-The navi-phat.jar is the devops friendly java JAR file that contains everything you need to run the HandiNAVI process, except for the database and the server.yml file that tells HandiNAVI how to connect to that database.
+The [navi-2.0.0-SNAPSHOT-phat.jar](http://repository-chiralbehaviors.forge.cloudbees.com/snapshot/com/chiralbehaviors/CoRE/navi/2.0.0-SNAPSHOT/navi-2.0.0-20150915.043138-1-phat.jar) is the devops friendly java JAR file that contains everything you need to run the HandiNAVI process, except for the database and the server.yml file that tells HandiNAVI how to connect to that database.
 
 
