@@ -1,4 +1,4 @@
-This page describes the Phantasm system in Ultrastructure.  
+This page describes the Phantasm data and behavior modeling system provided by Ultrastructure.  
 
 ## Phantasm 
 
