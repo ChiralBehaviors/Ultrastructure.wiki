@@ -1,1 +1,0 @@
-This page describes the Protocol ruleform.  The Protocol compound ruleform defines the contents of the work process.
