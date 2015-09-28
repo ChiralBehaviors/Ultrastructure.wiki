@@ -2,8 +2,10 @@
 
 [HandiNAVI - UaaS](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-as-a-Service)
 
-[US GraphQL API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-GraphQL-API)
+[Phantasm GraphQL API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-GraphQL-API)
 
-[Phantasm]()
+[Phantasm JSON-LD API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-JSON-LD-API)
+
+[Phantasm Java API]()
 
 [Workspaces]()
