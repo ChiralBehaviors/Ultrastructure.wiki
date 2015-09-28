@@ -1,1 +1,0 @@
-This page describes the MetaProtocol ruleform.  The meta protocol compound ruleform describes the rules for reading Protocol ruleforms. 
