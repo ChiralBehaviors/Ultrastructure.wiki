@@ -1,1 +1,0 @@
-This page describes the concept of the Java Persistence API (JPA) and the use of this API in the core ultrastructure implementation.
