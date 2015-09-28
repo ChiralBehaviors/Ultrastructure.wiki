@@ -1,1 +1,0 @@
-This page describes the concept of network ruleforms and lists the network ruleforms in the core implementation of ultrastructure.
