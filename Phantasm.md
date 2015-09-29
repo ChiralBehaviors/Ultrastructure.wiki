@@ -26,12 +26,12 @@ The Ultrastructure platform provides three kinds of APIs for the Phantasm model:
 
 ### Phantasm.Java
 
-Phantasm.Java is an annotation based framework for binding Java object into the Phantasm facet model.  For each Phantasm facet, a Java interface may be generated that can by used at runtime to provide a fully functional Java API for interacting with Phantasms as if they were Java Objects.  While these interfaces can be hand crafted, these are invariably generated from either the workspace dsl or the facet data itself.
+[Phantasm.Java]() is an annotation based framework for binding Java object into the Phantasm facet model.  For each Phantasm facet, a Java interface may be generated that can by used at runtime to provide a fully functional Java API for interacting with Phantasms as if they were Java Objects.  While these interfaces can be hand crafted, these are invariably generated from either the workspace dsl or the facet data itself.
 
 ### Phantasm.JSON-LD
 
-Phantasm.JSON-LD is a self describing REST based API for interacting with the entire Ultrastructure system, not simply the Phantasm model Ultrastructure provides to end developers of the system.  JSON-LD provides the typing system for Ultrastructure as well.  JSON-LD is convertible to RDF, and provides not only the metadata API for the Ultrastructure platform, but a REST resource API for the Phantasm model.
+[Phantasm.JSON-LD]() is a self describing REST based API for interacting with the entire Ultrastructure system, not simply the Phantasm model Ultrastructure provides to end developers of the system.  [JSON-LD](http://json-ld.org) provides the typing system for Ultrastructure as well.  JSON-LD is convertible to RDF, and provides not only the metadata API for the Ultrastructure platform, but a REST resource API for the Phantasm model.
 
 ### Phantasm.GraphQL
 
-Phantasm.GraphQL
+[Phantasm.GraphQ]()L provides a workspace oriented [GraphQL API]().  The [GraphQL types]() are dynamically generated (and cached, naturally) from the Phantasm facets defined in [Ultrastructure Workspaces]()
