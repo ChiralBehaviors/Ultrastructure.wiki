@@ -15,4 +15,23 @@ Phantasm provides the ability to add aspect defined state to an existential rule
 Ultrastructure provides a rich set of ruleforms that describe authorized relationships between other ruleforms.  In the Ultrastructure model, we use NetworkRuleforms to define homogenous graphs within an existential type.  US also has attribute authorizations with allow us to define authorized attributes that are associated with an existential entity when it is classified by a relationship to a parent entity.  This can be used as a classification.  For example, we can say that if a Product "is-a" "Computer" that product instance should have the "price" and "discount" attributes.
 
 Classification of attributes provides US with a "view" into a complex entity.  Although a given product may in fact be a computer, it may also be classified as a depreciable asset.  When viewed through the classification of a computer, the attributes may well be disjoint from the attributes viewed through the classification as a depreciable asset.  Classifications are thus state facets of a larger whole.
- 
+
+## Phantasm APIs
+
+The Ultrastructure platform provides three kinds of APIs for the Phantasm model:
+
+* Phantasm.Java
+* Phantasm.JSON-LD
+* Phantasm.GraphQL
+
+### Phantasm.Java
+
+Phantasm.Java is an annotation based framework for binding Java object into the Phantasm facet model.  For each Phantasm facet, a Java interface may be generated that can by used at runtime to provide a fully functional Java API for interacting with Phantasms as if they were Java Objects.  While these interfaces can be hand crafted, these are invariably generated from either the workspace dsl or the facet data itself.
+
+### Phantasm.JSON-LD
+
+Phantasm.JSON-LD is a self describing REST based API for interacting with the entire Ultrastructure system, not simply the Phantasm model Ultrastructure provides to end developers of the system.  JSON-LD provides the typing system for Ultrastructure as well.  JSON-LD is convertible to RDF, and provides not only the metadata API for the Ultrastructure platform, but a REST resource API for the Phantasm model.
+
+### Phantasm.GraphQL
+
+Phantasm.GraphQL
