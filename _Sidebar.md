@@ -2,7 +2,7 @@
 
 [HandiNAVI - UaaS](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-as-a-Service)
 
-[Phantasm Data Model](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Phantasm)
+[Phantasm Model](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Phantasm)
 
 [Phantasm GraphQL API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-GraphQL-API)
 
