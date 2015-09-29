@@ -1,14 +1,14 @@
-This page describes the Phantasm data and behavior modeling system provided by Ultrastructure.  
+This page describes the Phantasm data and behavior modeling system provided by the Ultrastructure platform.  
 
 ## Phantasm 
 
-Phantasm is a simple, elegant way to model complex, multi faceted systems in Ultrastructure.  The Phantasm model is a graph data and query model that provides an aspect oriented data modeling view of complex systems.
+Phantasm is a simple, elegant way to model complex, multi faceted systems in Ultrastructure.  The Phantasm model is based on a graph data and query model that provides an aspect oriented view of complex systems.
 
-Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to present the Ultrastructure system model as an API.  Phantasm is largely concerned with graph relationships, but as a natural interpretation of the model is quite object oriented, the Phantasm data model combined with animating code (in any language) provides a quite compelling programming model.
+Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to present the underlying Ultrastructure model as a usable API.  Phantasm is largely concerned with graph relationships, however a natural interpretation of the Phantasm model is isomorphic to mainstream object oriented models.  The Phantasm data model combined with animating code (in any language) provides a quite compelling programming model.  This model is simple and maps quite easily to how people intuitively model the systems they're interested in.
 
 ## Phantasm Data Model
 
-Phantasm provides the ability to add aspect defined state to an existential ruleform instance - e.g. a Product, Agency, etc. row.  This aspect defined state is represented in the workspace by the Facet declarations.  In the [workspace dsl](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Workspace-DSL) each of the [existential ruleform types]() can define facets.  These facets provide the data
+From the 10K level, Phantasm provides the ability to add aspect defined state to an existential ruleform instance - e.g. a Product, Agency, etc. row.  This aspect defined state is represented in the workspace by the Facet declarations.  In the [workspace dsl](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Workspace-DSL) each of the [existential ruleform types]() can define facets.  These facets provide the data and relationship constraints that correspond to a Type in object oriented languages.
 
 ## Facets and Classifications
 
