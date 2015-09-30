@@ -1,6 +1,10 @@
 Welcome to the Ultrastructure wiki!
 ***
 
+See [About the Ultrastructure Project](https://github.com/ChiralBehaviors/Ultrastructure/wiki/About-the-Ultrastructure-Project) for information about the project (obviously) and where we're going with it.
+
+***
+
 Ultrastructure is a theory for the modeling of complex systems.  The Ultrastructure platform is an implementation of this theory that provides a compact, incredibly expressive platform for quickly building out applications.  Ultrastructure as a Service is a drop dead simple service for vertical, multi tenant hosting of applications built on the Ultrastructure platform.
 
 See [Things We Like About This Stuff](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Things-We-Like-About-This-Stuff) for high level usefulness.
