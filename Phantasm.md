@@ -14,9 +14,25 @@ From the 10K level, Phantasm provides the ability to add aspect defined state to
 
 ## Facets and Classifications
 
-Ultrastructure provides a rich set of ruleforms that describe authorized relationships between other ruleforms.  In the Ultrastructure model, we use NetworkRuleforms to define homogenous graphs within an existential type.  US also has attribute authorizations with allow us to define authorized attributes that are associated with an existential entity when it is classified by a relationship to a parent entity.  This can be used as a classification.  For example, we can say that if a Product "is-a" "Computer" that product instance should have the "price" and "discount" attributes.
+Ultrastructure provides a rich set of ruleforms that describe authorized relationships between other ruleforms.  In the Ultrastructure model, we use NetworkRuleforms to define homogenous graphs within an existential type.  We can also use Attribute ruleforms to attach AttributeValues to these existential types to store primitive values (String, Number, JSON, etc).  However, now we have a tangled mess of slinkies and piles of primitive state that's a bit hard to wrap your head around even with moderate complexity.
 
-Classification of attributes provides US with a "view" into a complex entity.  Although a given product may in fact be a computer, it may also be classified as a depreciable asset.  When viewed through the classification of a computer, the attributes may well be disjoint from the attributes viewed through the classification as a depreciable asset.  Classifications are thus state facets of a larger whole.
+To solve this, Ultrastructure provides a classification structure that operates much like a Java class or interface.  In the simple form, we can use the "Is-A" relationship to simulate type definition.  The {relationship, child} tuple defines the "type" of something.  For example, if I have "Sly Stone" as an Agency, I can say "Sly Stone" "Is-A" "Customer".  This 3 tuple defines the NetworkRuleform that represents this edge in the graph.  We can take the classifier - i.e. the relationship - and the classification and create a Facet - in the example above {"Is-A", "Customer"}.
+
+Classifications provide an intuitive "view" into a complex entity.  Although a given product may in fact be a computer, it may also be classified as a depreciable asset.  When viewed through the classification of a computer, the attributes may well be disjoint from the attributes viewed through the classification as a depreciable asset.  Classifications are thus state facets of a larger whole.
+
+## Attributes and Primitive State
+
+Ultrastructure distinguishes between pure primitive state, such as Strings, booleans, Numbers and Timestamps and relationships between existential entities.  Primitive state is represented by Attributes and AttributeValues.
+
+Using the Facet classification, we can authorize (or define) what attribute state belongs to this classification.  So in the example of {"Is-A", "Customer"}, we could add attribute state to this facet such as "Customer Name", "Title of Courtesy", etc.
+
+## Relationships Between Entities
+
+We can also use the Facet model to provide a way to authorize (or define) what relationships are allowed between entities, and what their cardinality should be.  To continue with our example, {"Is-A", "Customer"} may define a relationship called "Contact" to another existential entity {"Is-A", "Employee"}.  This allows us to create the equivalent of a typed object pointer in the sea of links that may or may not be there.
+
+## Making Sense Of Graphs
+
+What the Phantasm model provides is a simple way of intrinsically classifying state and relationships.  This is captured in the form of a classification of entities using the graph of entities itself.  What this means is that the metadata for the system is almost entirely captured by the data representation itself.  The act of classification - i.e. creating an edge from one entity to another through a relationship - creates Phantasms.
 
 ## Phantasm APIs
 
