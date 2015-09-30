@@ -28,4 +28,4 @@ Since that time, we’ve been refining the development process support so that w
 
 We’ve been focused on finishing up the work we’ve been doing on 2.0.0.  The goal of that release is to make it (reasonably) easy to build applications on the platform from strictly a browser based development perspective.  From a tactical perspective, we’ve been focusing on vertical multi tenancy, capability based security and authentication around the data model.  The idea here is that if we're building applications on top of my Ultrastructure platform, we need a way of controlling the visibility and access of data and process.
 
-Things are looking good for the 2.0.0 release.  Only a few issues remain, although we do keep finding some rough edges that we want sanded down before a full schema freeze.
+Things are looking good for the [2.0.0 release](https://github.com/ChiralBehaviors/Ultrastructure/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.0.0).  Only a few issues remain, although we do keep finding some rough edges that we want sanded down before a full schema freeze.
