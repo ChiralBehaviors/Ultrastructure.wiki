@@ -4,9 +4,9 @@ This page describes the Phantasm data and behavior modeling system provided by t
 
 Phantasm is a simple, elegant way to model complex, multi faceted systems in Ultrastructure.  The Phantasm model is based on a graph data and query model that provides an aspect oriented view of complex systems.
 
-Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to present the underlying Ultrastructure model as a usable API.  Phantasm is largely concerned with graph relationships, however a natural interpretation of the Phantasm model is isomorphic to mainstream object oriented models.  The Phantasm data model combined with animating code (in any language) provides a quite compelling programming model.  This model is simple and maps quite easily to how people intuitively model the systems they're interested in.
+Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to present the underlying Ultrastructure model as a usable data API.  Phantasm is largely concerned with graph relationships and controlling their complexity, however a natural interpretation of the Phantasm model is isomorphic to mainstream object oriented models.  The Phantasm data model combined with animating code (in any language) provides a quite compelling programming model.  This model is simple and maps quite easily to how people intuitively model the systems they're interested in.
 
-As such, Phantasm provides the primary API interface model into the Ultrastructure Platform.
+As such, Phantasm provides the primary data API interface model into the Ultrastructure Platform.
 
 ## Phantasm Data Model
 
@@ -48,8 +48,8 @@ The Ultrastructure platform provides three kinds of APIs for the Phantasm model:
 
 ### Phantasm.JSON-LD
 
-[Phantasm.JSON-LD]() is a self describing REST based API for interacting with the entire Ultrastructure system, not simply the Phantasm model Ultrastructure provides to end developers of the system.  [JSON-LD](http://json-ld.org) provides the typing system for Ultrastructure as well.  JSON-LD is convertible to RDF, and provides not only the metadata API for the Ultrastructure platform, but a REST resource API for the Phantasm model.
+[Phantasm.JSON-LD]() is a self describing REST based API for interacting with the entire Ultrastructure system, not simply the Phantasm model Ultrastructure provides to end developers of the system.  [JSON-LD](http://json-ld.org) provides the typing system for Ultrastructure as well.  JSON-LD is convertible to RDF, and provides not only the metadata API for the Ultrastructure platform, but supplies the traditional REST resource API for the Phantasm model.
 
 ### Phantasm.GraphQL
 
-[Phantasm.GraphQ]()L provides a workspace oriented [GraphQL API]().  The [GraphQL types]() are dynamically generated (and cached, naturally) from the Phantasm facets defined in [Ultrastructure Workspaces]()
+[Phantasm.GraphQ]()L provides a workspace oriented [GraphQL API]().  The [GraphQL types]() are dynamically generated (and cached, naturally) from the Phantasm facets defined in [Ultrastructure Workspaces](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Workspaces)
