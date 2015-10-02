@@ -20,7 +20,7 @@ The Ultrastructure platform provides rich, graph oriented modeling that allows y
 The Ultrastructure theory is a process based modeling theory.  The Ultrastructure platform contains a powerful job oriented workflow system that provides the dynamic animation of the data in the system.  This means that the complex data models can be seamlessly animated by compact workflow rules.
 
 ## Language Integration
-Java language integration is provided via an annotation driven framework.  Developers can create their own interfaces or they can be generated from the metadata in the Ultrastructure platform.  This light touch framework provides a powerful way to leverage the Ultrastructure platform in a simple, natural fashion for Java programmers.
+Java language integration is provided via an annotation driven framework.  Developers can create their own interfaces or they can be generated from the metadata in the Ultrastructure platform.  This light touch framework provides a powerful way to leverage the Ultrastructure platform in a simple, natural fashion for JVM language programmers.
 
 ## Sophisticated Querying
 The Ultrastructure platform is built on a Java Persistence API (JPA) and thus gains all the sophisticated querying features of the JPA.  The full Ultrastructure object-relational model is expressed in JPA and the full gamut of JPA features are available to the programmer, if required - note that most of the time, no additional queries will be needed, given the nature of Ultrastructure applications.
