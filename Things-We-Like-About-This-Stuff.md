@@ -1,6 +1,6 @@
 
 ## Web Ready
-The Ultrastructure platform provides multiple mechanisms for using Ultrastructure as a service.  The platform provides seamless graph GRUD by implementing [Facebook's GraphQL](https://facebook.github.io/graphql/).  Using GraphQL, a single HTTP resource provides CRUD on complicated graphs with ease.
+The Ultrastructure platform provides multiple mechanisms for using Ultrastructure as a service.  The platform provides seamless graph GRUD by implementing [Facebook's GraphQL](https://facebook.github.io/graphql/).  Using GraphQL, a single HTTP resource provides CRUD on complicated graphs with a single round trip.
 
 The Ultrastructure platform also provides traditional REST endpoints that provide you with JSON-LD enhanced data.  In addition to REST CRUD, these REST resources also provide complete access to the metadata that defines your system.
 
