@@ -28,14 +28,14 @@ The syntax for the Workspace DSL is defined by an Antlr4 grammar.  You can brows
             };
         version = "Version" "version" text;
         edges {
-            type.kernel::IsValidatedBy.typeValues
+            type.IsValidatedBy.typeValues
         }
         
     }
     locations {
         MavenArtifact = "MavenArtifact" "A maven artifact";
         facets {
-            kernel::IsA.MavenArtifact { artifactId classification groupId type version }
+            IsA.MavenArtifact { artifactId classification groupId type version }
         }
     }
     products {
@@ -43,13 +43,13 @@ The syntax for the Workspace DSL is defined by an Antlr4 grammar.  You can brows
         Thing2 = "Thing2" "Thing 2";
         Thing3 = "Thing3" "Thing 3";
         edges {
-            this.kernel::HasMember.Thing1
+            this.HasMember.Thing1
         }
         facets {
-            kernel::IsA.Thing1 { aliases URI discount properties }
+            IsA.Thing1 { aliases URI discount properties }
                 constraints {
-                    one thing1Of: kernel::IsA.Thing2
-                    one derivedFrom: kernel::IsA.MavenArtifact
+                    one thing1Of: IsA.Thing2
+                    one derivedFrom: IsA.MavenArtifact
                 }
         }
     }
