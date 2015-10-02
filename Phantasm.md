@@ -52,4 +52,8 @@ The Ultrastructure platform provides three kinds of APIs for the Phantasm model:
 
 ### Phantasm.GraphQL
 
-[Phantasm.GraphQ]()L provides a workspace oriented [GraphQL API]().  The [GraphQL types]() are dynamically generated (and cached, naturally) from the Phantasm facets defined in [Ultrastructure Workspaces](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Workspaces)
+[Phantasm.GraphQL](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-GraphQL-API) provides a workspace oriented [GraphQL API](http://facebook.github.io/graphql/).  The [GraphQL types](https://facebook.github.io/graphql/#sec-Type-System) are dynamically generated (and cached, naturally) from the Phantasm facets defined in Ultrastructure [Workspaces](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Workspaces).  Each workspace becomes a namespace that provides a much needed organizational space over the GraphQL types.
+
+Phantasm.GraphQL provides a single endpoint into the Ultrastructure platform and presents both the metadata describing the system as well as single round trip graph queries that can gather all the information you need in one round trip.
+
+The Phantasm.GraphQL API also provides a plugin model for Phantasms, providing the equivalent of methods, and constructors (after insert triggers, for example) that can be seamlessly managed by the same Phantasm.GraphQL endpoint.
