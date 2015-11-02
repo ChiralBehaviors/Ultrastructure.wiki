@@ -9,7 +9,7 @@ Ultrastructure is a theory for the modeling of complex systems.  The Ultrastruct
 
 See [Things We Like About This Stuff](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Things-We-Like-About-This-Stuff) for high level usefulness.
 
-# Want To Try Ultrastructure?
+### Want To Try Ultrastructure?
 
 If you are particularly brave and and suffer from incurable insomnia, you can actually run this shit yourself.  How?  Well, go over to [Heroku](http://heroku.com) and get yourself a free account...  Then head over the our [Kitikaze project](https://github.com/ChiralBehaviors/kitakaze), which is a project that allows you to run the Northwind/Ultrastructure demo mashup on Heroku.
 
