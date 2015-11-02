@@ -15,3 +15,5 @@
 [Workspaces](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Workspaces)
 
 [Northwind/US Mashup](https://github.com/ChiralBehaviors/Northwind)
+
+[Kitikaze Heroku Project](https://github.com/ChiralBehaviors/kitakaze)
