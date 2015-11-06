@@ -4,7 +4,7 @@
 
 [HandiNAVI - UaaS](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-as-a-Service)
 
-[HandiNAVI command reference](https://github.com/ChiralBehaviors/Ultrastructure/wiki/HandiNAVI-Commands)
+[HandiNAVI Command Reference](https://github.com/ChiralBehaviors/Ultrastructure/wiki/HandiNAVI-Commands)
 
 [Phantasm - UaaP](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Phantasm)
 
