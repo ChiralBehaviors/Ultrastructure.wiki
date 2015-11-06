@@ -4,6 +4,8 @@
 
 [HandiNAVI - UaaS](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-as-a-Service)
 
+[HandiNAVI command reference](https://github.com/ChiralBehaviors/Ultrastructure/wiki/HandiNAVI-Commands)
+
 [Phantasm - UaaP](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Phantasm)
 
 [Phantasm GraphQL API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-GraphQL-API)
