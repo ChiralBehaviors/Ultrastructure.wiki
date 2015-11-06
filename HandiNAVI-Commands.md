@@ -1,5 +1,10 @@
 [HandiNAVI]() provides a number of commands for administering your Ultrastructure instance.  These are command line tools that are invoked by running the HandiNAVI executable jar file.  It is assumed by the commands that you are running in an environment with the JDBC_URL system environment variable correctly set to your PostgreSQL database instance.
 
+## Running HandiNAVI Commands
+
+Commands are invoked by executing the HandiNAVI jar:
+    java -jar navi.jar <command> <args...>
+
 ## Command Help
 
 Running the HandiNAVI jar without arguments will provide top level help on all available commands.  You may then use the help facilities for detailed help on any command
