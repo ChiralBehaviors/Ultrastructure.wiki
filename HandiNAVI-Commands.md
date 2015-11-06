@@ -12,7 +12,9 @@ Running the HandiNAVI jar without arguments will provide top level help on all a
 
 ## Bootstrap Command
 
-Bootstrap the Ultrastructure instance into the PostrgreSQL database.  This is used to load the Ultrastructure schemas and bootstrap the kernel workspace of the instance.
+The _bootstrap_ command will initial the Ultrastructure instance into the PostrgreSQL database.  This is used to load the Ultrastructure schemas and bootstrap the kernel workspace of the instance.  
+
+This command is idempotent in that you can only initialize the instance once.  The bootstrap will also apply any incremental schema changes that may need to be applied periodically as the system evolves.
 
 ## Clear Command
 
