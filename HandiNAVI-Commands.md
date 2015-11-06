@@ -3,7 +3,8 @@
 ## Running HandiNAVI Commands
 
 Commands are invoked by executing the HandiNAVI jar:
-    java -jar navi.jar <command> <args...>
+
+    `java -jar navi.jar <command> <args...>` 
 
 ## Command Help
 
@@ -32,4 +33,3 @@ The _load-snap_ command will load a state snapshot into the Ultrastructure insta
 ## Manifest Command
 
 The _manifest_ command will manifest a workspace in the Ultrastructure instance given a workspace DSL
-
