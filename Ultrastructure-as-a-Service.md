@@ -4,6 +4,12 @@ This page describes the HandiNAVI Dropwizard application the presents Ultrastruc
 
 HandiNAVI is the class name of our [Dropwizard application](http://www.dropwizard.io/).  This is a single jar, ops friendly HTTP service that implements the Ultrastructure platform API.
 
+***
+
+See [HandiNAVI command reference](https://github.com/ChiralBehaviors/Ultrastructure/wiki/HandiNAVI-Commands) for command line administration tools provided by the HandiNAVI executable jar
+
+***
+
 ## What's Included
 - [Phantasm GraphQL API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-GraphQL-API) - JSON based Query and Mutation through Facebook's graph query language
 - [Phantasm JSON-LD API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-JSON-LD-API) Self describing types and link navigatable state for Ultrastructure
