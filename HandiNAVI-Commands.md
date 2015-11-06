@@ -4,7 +4,7 @@
 
 Commands are invoked by executing the HandiNAVI jar:
 
-    `java -jar navi.jar <command> <args...>` 
+    java -jar navi.jar <command> <args...>
 
 ## Command Help
 
