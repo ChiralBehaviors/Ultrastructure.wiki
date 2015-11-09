@@ -4,7 +4,7 @@ This page describes the Phantasm data and behavior modeling system provided by t
 
 Phantasm is a simple, elegant way to model complex, multi faceted systems in Ultrastructure.  The Phantasm model is based on a graph data and query model that provides an aspect oriented view of complex systems.
 
-Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to present the underlying Ultrastructure model as a usable data API.  Phantasm is largely concerned with graph relationships and controlling their complexity, however a natural interpretation of the Phantasm model is isomorphic to mainstream object oriented models.  The Phantasm data model combined with animating code (in any language) provides a quite compelling programming model.  This model is simple and maps quite easily to how people intuitively model the systems they're interested in.
+Phantasm solves a particular problem in the Ultrastructure ecosphere, namely how to present the underlying Ultrastructure model as a usable data model API.  Phantasm is largely concerned with graph relationships and controlling their complexity, however a natural interpretation of the Phantasm model is isomorphic to mainstream object oriented models.  The Phantasm data model combined with animating code (in any language) provides a quite compelling programming model.  This model is simple and maps quite easily to how people intuitively model the systems they're interested in.
 
 As such, Phantasm provides the primary data API interface model into the Ultrastructure Platform.
 
