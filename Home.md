@@ -18,3 +18,19 @@ See the [Northwind/Ultrastructure](http://chiralbehaviors.github.io/Northwind/) 
 ***
 
 ![CoRE](https://github.com/ChiralBehaviors/Ultrastructure/blob/master/site/media/core.png)
+
+***
+
+## Ultrastructure Value Proposition
+
+From Mary Parmelee's thesis on Ultrastructure:
+
+> Instead of developing a static system based on a snapshot of functional requirements, Ultrastructure Theory creates an environment of perpetual system development that is controlled by the domain expert. The rules that govern system processes can be easily deleted, updated and modified in the data to meet the needs of changing functional requirements. In order to achieve this functionality, Ultrastructure Theory significantly modifies and redefines conventional systems design methodology in four ways.
+
+> First, Ultrastructure Theory redefines the arbitrary distinctions between programming code and data. From a holistic perspective, the most relevant distinction between programming code and data is with respect to change. The data is easily changed without affecting the structure of the physical system, the code is difficult to change, requires special knowledge of a programming language and often requires interpretation of needs to a programmer in the form of functional requirements. There is no real boundary that precludes defining and manipulating data with data. This allows Ultrastructure Theory to put most of the production system rules in the data rather than in programming code.
+
+> Second, Ultrastructure Theory redefines the purpose of database applications from capturing and managing collections of data, to capturing and managing the knowledge of domain experts. Essentially, this means changing the goal of conventional database design from optimization for data retrieval, to optimization for knowledge extraction.
+
+> Third, Ultrastructure Theory encapsulates the reference knowledge model into knowledge objects (universals). Discovery of this substructure overcomes the expert systems size barrier by simplifying the data model to a manageable level of complexity for encoded rules, and it translates well within the constraints of a standard relational schema.
+
+> Finally, Ultrastructure Theory abstracts the relational model itself by imposing place value order and representing complex instead of atomic data types. This creates a semantic framework for representing complex data types in the data itself rather than in the structure of the relational model and programming languages.
