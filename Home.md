@@ -23,7 +23,7 @@ See the [Northwind/Ultrastructure](http://chiralbehaviors.github.io/Northwind/) 
 
 ## Ultrastructure Value Proposition
 
-From Mary Parmelee's thesis on Ultrastructure:
+From [Mary Parmelee's thesis on Ultrastructure Design Theory](https://www.evernote.com/shard/s1/sh/59b8abaf-85f5-44e7-84f0-922ab4709b5a/c4addb057df6f692):
 
 > Instead of developing a static system based on a snapshot of functional requirements, Ultrastructure Theory creates an environment of perpetual system development that is controlled by the domain expert. The rules that govern system processes can be easily deleted, updated and modified in the data to meet the needs of changing functional requirements. In order to achieve this functionality, Ultrastructure Theory significantly modifies and redefines conventional systems design methodology in four ways.
 
