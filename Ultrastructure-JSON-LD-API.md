@@ -1,1 +1,0 @@
-This page describes the Phantasm.json-ld API endpoint.
