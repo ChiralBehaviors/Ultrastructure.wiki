@@ -1,7 +1,3 @@
-[About the Ultrastructure Project](https://github.com/ChiralBehaviors/Ultrastructure/wiki/About-the-Ultrastructure-Project)
-
-[Ultrastructure Value Proposition](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-Value-Proposition)
-
 [MoAr Ultrastructure Info](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Moar-Info)
 
 [HandiNAVI - UaaS](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-as-a-Service)
