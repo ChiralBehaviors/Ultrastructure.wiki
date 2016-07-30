@@ -8,8 +8,6 @@
 
 [Phantasm GraphQL API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-GraphQL-API)
 
-[Phantasm JSON-LD API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-JSON-LD-API)
-
 [Phantasm Java API]()
 
 [Workspaces](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Workspaces)
