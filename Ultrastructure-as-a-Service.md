@@ -12,7 +12,6 @@ See [HandiNAVI command reference](https://github.com/ChiralBehaviors/Ultrastruct
 
 ## What's Included
 - [Phantasm GraphQL API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-GraphQL-API) - JSON based Query and Mutation through Facebook's graph query language
-- [Phantasm JSON-LD API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-JSON-LD-API) Self describing types and link navigatable state for Ultrastructure
 - [Phantasm Animation]() - Stored procedures and triggers for Phantasms.
 - [Security]() - Capability based security and OAuth bearer token authentication.
 
