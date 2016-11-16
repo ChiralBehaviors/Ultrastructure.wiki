@@ -36,19 +36,14 @@ What the Phantasm model provides is a simple way of intrinsically classifying st
 
 ## Phantasm APIs
 
-The Ultrastructure platform provides three kinds of APIs for the Phantasm model:
+The Ultrastructure platform provides two kinds of APIs for the Phantasm model:
 
 * Phantasm.Java
-* Phantasm.JSON-LD
 * Phantasm.GraphQL
 
 ### Phantasm.Java
 
 [Phantasm.Java]() is an annotation based framework for binding Java object into the Phantasm facet model.  For each Phantasm facet, a Java interface may be generated that can by used at runtime to provide a fully functional Java API for interacting with Phantasms as if they were Java Objects.  While these interfaces can be hand crafted, these are invariably generated from either the workspace dsl or the facet data itself.  These interfaces can then be used by any JVM compatible language to interact with Phantasm model.
-
-### Phantasm.JSON-LD
-
-[Phantasm.JSON-LD]() is a self describing REST based API for interacting with the entire Ultrastructure system, not simply the Phantasm model Ultrastructure provides to end developers of the system.  [JSON-LD](http://json-ld.org) provides the typing system for Ultrastructure as well.  JSON-LD is convertible to RDF, and provides not only the metadata API for the Ultrastructure platform, but supplies the traditional REST resource API for the Phantasm model.
 
 ### Phantasm.GraphQL
 
