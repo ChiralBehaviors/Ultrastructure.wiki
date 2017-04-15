@@ -1,6 +1,6 @@
 [MoAr Ultrastructure Info](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Moar-Info)
 
-[HandiNAVI - UaaS](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-as-a-Service)
+[HandiNAVI - UaaS](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-as-an-application)
 
 [HandiNAVI Command Reference](https://github.com/ChiralBehaviors/Ultrastructure/wiki/HandiNAVI-Commands)
 
