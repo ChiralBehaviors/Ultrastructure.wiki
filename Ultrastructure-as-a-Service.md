@@ -1,8 +1,8 @@
-This page describes the HandiNAVI Dropwizard application the presents Ultrastructure as a service.
+This page describes the HandiNAVI desktop and mobile application the presents Ultrastructure as an Application.
 
 ## HandiNAVI
 
-HandiNAVI is the class name of our [Dropwizard application](http://www.dropwizard.io/).  This is a single jar, ops friendly HTTP service that implements the Ultrastructure platform API.
+HandiNAVI is an installable Mac application.  The HandiNAVI application provides a universal user interface and single page application builder.  In addition, the HandiNavi provides a local NAVI endpoint for web applications.
 
 ***
 
@@ -11,6 +11,7 @@ See [HandiNAVI command reference](https://github.com/ChiralBehaviors/Ultrastruct
 ***
 
 ## What's Included
+- [Universal UI]() - Universal single page application UI runtime.
 - [Phantasm GraphQL API](https://github.com/ChiralBehaviors/Ultrastructure/wiki/Ultrastructure-GraphQL-API) - JSON based Query and Mutation through Facebook's graph query language
 - [Phantasm Animation]() - Stored procedures and triggers for Phantasms.
 - [Security]() - Capability based security and OAuth bearer token authentication.
@@ -47,5 +48,4 @@ Once you have the server.yml file created, you can launch the HandiNAVI process 
     java -jar navi-2.0.0-SNAPSHOT-phat.jar] -server server.yml
 
 The [navi-2.0.0-SNAPSHOT-phat.jar](http://repository-chiralbehaviors.forge.cloudbees.com/snapshot/com/chiralbehaviors/CoRE/navi/2.0.0-SNAPSHOT/navi-2.0.0-20150915.043138-1-phat.jar) is the devops friendly java JAR file that contains everything you need to run the HandiNAVI process, except for the database and the server.yml file that tells HandiNAVI how to connect to that database.
-
 
